@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Rezeki Passport</title>
+  <desc id="desc">A navy security shield seal with gold rings</desc>
+  <rect width="64" height="64" fill="#F1EDE4"/>
+  <circle cx="32" cy="32" r="25" fill="#16233F"/>
+  <circle cx="32" cy="32" r="25.5" fill="none" stroke="#B98B34" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="21.5" fill="none" stroke="#B98B34" stroke-width=".65" stroke-dasharray="1.8 1.8" opacity=".75"/>
+  <path d="M32 19.5c3.1 2.5 6.2 3.2 9 3.4v9.3c0 6.5-3.7 10.5-9 12.7-5.3-2.2-9-6.2-9-12.7v-9.3c2.8-.2 5.9-.9 9-3.4Z" fill="none" stroke="#C89B3C" stroke-linejoin="round" stroke-width="2.3"/>
+</svg>
